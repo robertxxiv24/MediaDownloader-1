@@ -1,4 +1,5 @@
-on:
+jobs,jobs:
+  on:
   push:
     branches: [ main, master ]
   pull_request:
